@@ -31,8 +31,6 @@ class Pairs {
         int[] result = new int[2];
         boolean hasFind = false;
 
-        int numId = 0;
-        int n2Id = 0;
         for (int i = 0; i < nums.length; i++) {
             if (hasFind)
                 break;
@@ -42,20 +40,14 @@ class Pairs {
                 if (hasFind)
                     break;
 
-                if (numId == n2Id) {
-                    n2Id++;
+                if (i == i2)
                     continue;
-                }
                 if (num + n2 == target) {
-                    result[0] = numId;
-                    result[1] = n2Id;
+                    result[0] = i;
+                    result[1] = i2;
                     hasFind = true;
                 }
-
-                n2Id++;
             }
-            n2Id = 0;
-            numId++;
         }
 
         return hasFind ? result : new int[0];
