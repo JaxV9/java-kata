@@ -1,4 +1,5 @@
-import java.io.*;
+package dedup;
+
 import java.util.*;
 
 class Solution {

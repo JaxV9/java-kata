@@ -1,4 +1,5 @@
-import java.io.*;
+package prefixes;
+
 import java.util.*;
 
 class Solution {

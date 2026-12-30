@@ -1,4 +1,5 @@
-import java.io.*;
+package twoSumSorted;
+
 import java.util.*;
 
 class Solution {

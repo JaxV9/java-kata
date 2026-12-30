@@ -1,3 +1,5 @@
+package uniqueChar;
+
 import java.util.*;
 
 public class Solution {

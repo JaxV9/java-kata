@@ -1,4 +1,5 @@
-import java.io.*;
+package moveZeroes;
+
 import java.util.*;
 
 class Solution {

@@ -1,4 +1,5 @@
-import java.io.*;
+package intersect;
+
 import java.util.*;
 
 class Solution {

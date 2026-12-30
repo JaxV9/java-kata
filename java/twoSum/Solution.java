@@ -1,5 +1,5 @@
+package twoSum;
 
-import java.io.*;
 import java.util.*;
 
 class Solution {

@@ -1,4 +1,5 @@
-import java.io.*;
+package adultNames;
+
 import java.util.*;
 
 class Solution {

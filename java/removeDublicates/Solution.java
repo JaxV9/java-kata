@@ -1,4 +1,5 @@
-import java.io.*;
+package removeDublicates;
+
 import java.util.*;
 
 class Solution {

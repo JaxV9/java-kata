@@ -1,7 +1,6 @@
-import java.io.*;
+package inventory;
+
 import java.util.*;
-import java.util.function.Function;
-import java.util.stream.Collectors;
 
 class Solution {
     public static void main(String[] args) {

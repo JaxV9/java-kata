@@ -1,4 +1,4 @@
-package java.palindrome;
+package palindrome;
 
 import java.util.*;
 

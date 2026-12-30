@@ -1,7 +1,6 @@
-import java.io.*;
+package fizzBuzz;
+
 import java.util.*;
-import java.util.stream.Collector;
-import java.util.stream.Collectors;
 
 class Solution {
     public static void main(String[] args) {

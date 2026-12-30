@@ -1,3 +1,5 @@
+package avgSalaryByDept;
+
 import java.util.*;
 
 public class Solution {
@@ -54,17 +56,18 @@ class Salaries {
 
     Map<String, Double> result = new LinkedHashMap<>();
     List<DeptSalary> deptSalaries = new ArrayList<>();
-    
 
-    for(Employee employee : employees) {
+    for (Employee employee : employees) {
       String currentDept = employee.dept();
 
-      if(deptSalaries.stream().filter(salary -> salary.dept().equals(currentDept)).toList().size() > 0) continue;
+      if (deptSalaries.stream().filter(salary -> salary.dept().equals(currentDept)).toList().size() > 0)
+        continue;
 
-      List<Double> salariesByDept = employees.stream().filter(em -> em.dept().equals(currentDept)).map(em -> em.salary()).toList();
+      List<Double> salariesByDept = employees.stream().filter(em -> em.dept().equals(currentDept))
+          .map(em -> em.salary()).toList();
       Double avg = 0.0;
 
-      for(Double salaryByDept : salariesByDept) {
+      for (Double salaryByDept : salariesByDept) {
         avg = avg + salaryByDept;
       }
       avg = avg / salariesByDept.size();
@@ -72,7 +75,7 @@ class Salaries {
     }
     deptSalaries.sort(Comparator.comparingDouble(DeptSalary::avg).reversed());
 
-    for(DeptSalary deptSalary : deptSalaries) {
+    for (DeptSalary deptSalary : deptSalaries) {
       result.put(deptSalary.dept(), deptSalary.avg());
     }
 

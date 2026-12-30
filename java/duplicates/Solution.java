@@ -1,5 +1,5 @@
+package duplicates;
 
-import java.io.*;
 import java.util.*;
 
 class Solution {
