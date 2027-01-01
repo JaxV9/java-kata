@@ -1,8 +1,5 @@
 package carRental;
 
-import java.io.*;
-import java.util.*;
-
 class Solution {
     public static void main(String[] args) {
         Vehicle[] vehicles = { new Car("Clio"), new Truck("Iveco"), new Bike("VTT") };
